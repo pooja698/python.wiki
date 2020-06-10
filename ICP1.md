@@ -10,6 +10,7 @@
 
 
 ## Write a program that accepts a sentence and replace each occurrence of ‘python’ with ‘pythons’ without using regex.
+![](https://user-images.githubusercontent.com/66696754/84305946-721c9380-ab20-11ea-948d-c406a15a19f6.png)
 
 
 ## Take two numbers from user and perform arithmetic operations on them.
