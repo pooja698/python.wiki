@@ -14,3 +14,4 @@
 
 
 ## Take two numbers from user and perform arithmetic operations on them.
+![](https://user-images.githubusercontent.com/66696754/84305963-78127480-ab20-11ea-9f12-f52d21025a43.png)
