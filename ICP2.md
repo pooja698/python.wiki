@@ -1,4 +1,5 @@
 ## Write a program, which reads weights (lbs.) of Nstudents into a list and convert these weights to kilograms in a separate list using:1) Loops and2) List comprehensionsN: No of students (Read input from user)
+![](https://user-images.githubusercontent.com/66696754/84426796-72349600-abe9-11ea-92b2-3ab473800eb4.png)
 
 ## Write a program that returns every other char of a given string starting with first using a function named “string_alternative”.
 
