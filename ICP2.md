@@ -6,3 +6,4 @@
 
 ## Write a python program to find the wordcountin a file for each line and thenprint the output.Finally store the output back to the file.
 ![](https://user-images.githubusercontent.com/66696754/84426805-75c81d00-abe9-11ea-91ba-044060d073a8.png)
+![](https://user-images.githubusercontent.com/66696754/84426814-795ba400-abe9-11ea-841d-d3a34f6c1a5c.png)
