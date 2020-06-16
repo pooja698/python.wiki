@@ -13,6 +13,7 @@ https://en.wikipedia.org/wiki/Deep_learning
 * Find all the links in the page (‘a’ tag)
 * Iterate over each tag(above) then return the link using attribute "href" using get
 * Save all the links in the file
+![](https://user-images.githubusercontent.com/66696754/84825368-f2db0400-afe6-11ea-818b-f2812a794e20.png)
 ## 3. Numpy
 * Using NumPy create random vector of size 20having only floatin the range 1-20.
 *  Then reshape the array to 4by 5.
