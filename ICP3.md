@@ -21,3 +21,4 @@ https://en.wikipedia.org/wiki/Deep_learning
 *  Then reshape the array to 4by 5.
 * Then replace the max in each row by 0(axis=1)(you can NOT implement it via for loop).
 ![](https://user-images.githubusercontent.com/66696754/84825403-fff7f300-afe6-11ea-98f0-09a1f50767ca.png)
+![](https://user-images.githubusercontent.com/66696754/84825423-02f2e380-afe7-11ea-9198-4886ffb1359a.png)
