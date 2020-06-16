@@ -4,6 +4,7 @@
 * Create a function to average salary
 * Create a Fulltime Employeeclass and it should inherit the properties of Employee class
 * Create the instances of Fulltime Employeeclass and Employee class and call their member functions.
+![](https://user-images.githubusercontent.com/66696754/84825283-d6d76280-afe6-11ea-8489-fe25adc1fbe8.png)
 
 ## 2.Write a simple program that parse a Wiki page mentioned below and follow the instructions:
 https://en.wikipedia.org/wiki/Deep_learning
