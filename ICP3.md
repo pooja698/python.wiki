@@ -20,3 +20,4 @@ https://en.wikipedia.org/wiki/Deep_learning
 * Using NumPy create random vector of size 20having only floatin the range 1-20.
 *  Then reshape the array to 4by 5.
 * Then replace the max in each row by 0(axis=1)(you can NOT implement it via for loop).
+![](https://user-images.githubusercontent.com/66696754/84825403-fff7f300-afe6-11ea-98f0-09a1f50767ca.png)
