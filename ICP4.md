@@ -5,4 +5,5 @@
 ![](https://user-images.githubusercontent.com/66696754/85093076-d12d7880-b1b0-11ea-83bb-8f893cfb5f63.png)
 ## 3. Implement linear SVMmethodusing scikit library.Use the samedataset aboveUse train_test_splitto. create training and testing partEvaluate the model on testing partusing score and classification_report(y_true, y_pred).
 ![](https://user-images.githubusercontent.com/66696754/85093084-d4286900-b1b0-11ea-801c-292ea95d691c.png)
+![](https://user-images.githubusercontent.com/66696754/85093088-d68ac300-b1b0-11ea-87f3-6eecf95e7560.png)
 ## Which algorithm you got better accuracy? Can you justify why?
