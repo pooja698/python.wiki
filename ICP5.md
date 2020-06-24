@@ -9,3 +9,4 @@
 Evaluate the model using RMSE and R2 score.https://umkc.box.com/s/ohp4ys6b1gv1qa8wxh7infnzw13vjeso
 **You need to delete the null values in the data set
 **You need to find the top 3 most correlated features to the target label(quality)
+![](https://user-images.githubusercontent.com/66696754/85489274-61930100-b595-11ea-8096-2793634f8c1a.png)
