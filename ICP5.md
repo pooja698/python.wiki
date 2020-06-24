@@ -11,3 +11,4 @@ Evaluate the model using RMSE and R2 score.https://umkc.box.com/s/ohp4ys6b1gv1qa
 **You need to find the top 3 most correlated features to the target label(quality)
 ![](https://user-images.githubusercontent.com/66696754/85489274-61930100-b595-11ea-8096-2793634f8c1a.png)
 ![](https://user-images.githubusercontent.com/66696754/85489277-62c42e00-b595-11ea-9deb-b5a317d5dedf.png)
+![](https://user-images.githubusercontent.com/66696754/85489283-63f55b00-b595-11ea-959a-ddeae4b733c2.png)
