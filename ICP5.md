@@ -2,6 +2,7 @@
 * for this task you need to plot GaurageArea field and SalePrice in scatter plot, then check which numbers are anomalies. 
 
 ![](https://user-images.githubusercontent.com/66696754/85489261-5cce4d00-b595-11ea-887d-1683c319fbdd.png)
+![](https://user-images.githubusercontent.com/66696754/85489267-5d66e380-b595-11ea-913d-5eb0ccba7776.png)
 
 ## 2. Create Multiple Regression for the “wine quality” dataset. In this data set “quality” is the target label.
 Evaluate the model using RMSE and R2 score.https://umkc.box.com/s/ohp4ys6b1gv1qa8wxh7infnzw13vjeso
