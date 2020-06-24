@@ -1,7 +1,7 @@
 ## 1.Delete all the outlierdata for the GarageArea field (for the same data set in the use case: House Prices).
 * for this task you need to plot GaurageArea field and SalePrice in scatter plot, then check which numbers are anomalies. 
 
-
+![](https://user-images.githubusercontent.com/66696754/85489261-5cce4d00-b595-11ea-887d-1683c319fbdd.png)
 
 ## 2. Create Multiple Regression for the “wine quality” dataset. In this data set “quality” is the target label.
 Evaluate the model using RMSE and R2 score.https://umkc.box.com/s/ohp4ys6b1gv1qa8wxh7infnzw13vjeso
