@@ -7,5 +7,6 @@ https://umkc.box.com/s/a9lzu9qoqfkbhjwk5nz9m6dyybhl1wqy
 ![](https://user-images.githubusercontent.com/66696754/85814587-dbf58980-b72b-11ea-9209-4b30412f4159.png)
 ![](https://user-images.githubusercontent.com/66696754/85814588-dc8e2000-b72b-11ea-981e-b5c5dc558b4c.png)
 ## 2.Calculate the silhouette score for the above clustering.
+![](https://user-images.githubusercontent.com/66696754/85814590-dc8e2000-b72b-11ea-9e4c-97b81380080e.png)
 ## 3.Try feature scaling to see if it will improve the Silhouette score.
 ## 4.Apply PCA on the same dataset.
