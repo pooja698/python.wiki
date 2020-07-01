@@ -5,6 +5,7 @@
 ### b. change the tfidfvectorizer to use bigram and see how the accuracy changes    
       TfidfVectorizer(ngram_range=(1,2))
 ![](https://user-images.githubusercontent.com/66696754/86192497-59940d80-bb0f-11ea-8291-fcbff4328543.png)
+![](https://user-images.githubusercontent.com/66696754/86192499-59940d80-bb0f-11ea-97e7-d1491039e58f.png)
 ### c. Setargument stop_words='english'and see how accuracy changes
 ## 2. Extract the following web URL text using BeautifulSoup
      https://en.wikipedia.org/wiki/Google
