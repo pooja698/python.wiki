@@ -8,6 +8,7 @@
 ## 2. Extract the following web URL text using BeautifulSoup
      https://en.wikipedia.org/wiki/Google
 ![](https://user-images.githubusercontent.com/66696754/86192466-47b26a80-bb0f-11ea-95f0-c0e9576123f8.png)
+![](https://user-images.githubusercontent.com/66696754/86192489-57ca4a00-bb0f-11ea-836e-66a4697c4d8b.png)
 ## 3. Save it in input.txt
 ## 4. Apply the following on the “input.txt”and show output:
 ### a. Tokenization
