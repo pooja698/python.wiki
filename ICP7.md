@@ -7,6 +7,7 @@
 ![](https://user-images.githubusercontent.com/66696754/86192497-59940d80-bb0f-11ea-8291-fcbff4328543.png)
 ![](https://user-images.githubusercontent.com/66696754/86192499-59940d80-bb0f-11ea-97e7-d1491039e58f.png)
 ### c. Setargument stop_words='english'and see how accuracy changes
+![](https://user-images.githubusercontent.com/66696754/86192500-59940d80-bb0f-11ea-84be-43175aa8dafd.png)
 ## 2. Extract the following web URL text using BeautifulSoup
      https://en.wikipedia.org/wiki/Google
 ![](https://user-images.githubusercontent.com/66696754/86192466-47b26a80-bb0f-11ea-95f0-c0e9576123f8.png)
