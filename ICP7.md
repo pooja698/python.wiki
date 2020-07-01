@@ -16,6 +16,7 @@
 ## 4. Apply the following on the “input.txt”and show output:
 ### a. Tokenization
 ### b. POS
+![](https://user-images.githubusercontent.com/66696754/86192490-5862e080-bb0f-11ea-8396-620a4c893be8.png)
 ### c. Stemming
 ![](https://user-images.githubusercontent.com/66696754/86192491-5862e080-bb0f-11ea-9dd5-c70f8218a910.png)
 ### d. Lemmatization 
