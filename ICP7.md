@@ -15,6 +15,7 @@
 ## 3. Save it in input.txt
 ## 4. Apply the following on the “input.txt”and show output:
 ### a. Tokenization
+![](https://user-images.githubusercontent.com/66696754/86192496-59940d80-bb0f-11ea-95c1-b13c3895bdf7.png)
 ### b. POS
 ![](https://user-images.githubusercontent.com/66696754/86192490-5862e080-bb0f-11ea-8396-620a4c893be8.png)
 ### c. Stemming
