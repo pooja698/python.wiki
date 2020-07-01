@@ -24,4 +24,5 @@
 ### d. Lemmatization 
 ![](https://user-images.githubusercontent.com/66696754/86192494-58fb7700-bb0f-11ea-9038-5b4e31590b62.png)
 ### e. Trigram
+![](https://user-images.githubusercontent.com/66696754/86192495-58fb7700-bb0f-11ea-8e88-8387590ddc63.png)
 ### f. Named Entity Recognition
