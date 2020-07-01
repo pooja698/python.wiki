@@ -20,6 +20,7 @@
 ### c. Stemming
 ![](https://user-images.githubusercontent.com/66696754/86192491-5862e080-bb0f-11ea-9dd5-c70f8218a910.png)
 ![](https://user-images.githubusercontent.com/66696754/86192492-5862e080-bb0f-11ea-9aea-6bdfdcb225b0.png)
+![](https://user-images.githubusercontent.com/66696754/86192493-58fb7700-bb0f-11ea-9579-4d872137a2a0.png)
 ### d. Lemmatization 
 ![](https://user-images.githubusercontent.com/66696754/86192494-58fb7700-bb0f-11ea-9038-5b4e31590b62.png)
 ### e. Trigram
