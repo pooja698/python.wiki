@@ -8,3 +8,4 @@
 ### Breast Cancerdataset is designated to predict if a patient has Malignant (M) or Benign = Bcancer
 ![](https://user-images.githubusercontent.com/66696754/86431956-c51ade00-bcbb-11ea-96ab-96acb29c62ca.png)
 ![](https://user-images.githubusercontent.com/66696754/86431987-dcf26200-bcbb-11ea-989c-74d7f5cea657.png)
+![](https://user-images.githubusercontent.com/66696754/86431991-dfed5280-bcbb-11ea-8ebd-be28787cf3ad.png)
