@@ -11,4 +11,7 @@
 ![](https://user-images.githubusercontent.com/66696754/87501899-dbaf2680-c625-11ea-8a3a-e20f63bf82b7.png)
 ![](https://user-images.githubusercontent.com/66696754/87501900-dbaf2680-c625-11ea-8ebd-08e39234ac58.png)
 ![](https://user-images.githubusercontent.com/66696754/87501901-dc47bd00-c625-11ea-88a4-4071ddc1d1e9.png)
+## Bonus question
+## 1.Plot the loss and accuracy using history object
+## 2.Predict over one sample of data and check what will be the prediction for that
 ![](https://user-images.githubusercontent.com/66696754/87501902-dc47bd00-c625-11ea-9d8f-56da06e06894.png)
