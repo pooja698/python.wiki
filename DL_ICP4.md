@@ -17,6 +17,7 @@
 ### Dropout layer at 20%.
 ### Fully connected layer with 512 units and a rectifier activation function.
 ### Dropout layer at 20%.
-### Fully connected output layer with 10 units and a Softmax activation functionDid the performance change?
+### Fully connected output layer with 10 units and a Softmax activation function.
+### Did the performance change?
 ## 2. predict the first 4 image of the test data. Then, print the actual label for those 4 images (label means the probability associated with them) to check if the model predicted correctly or not.
 ## 3.Visualize Loss and Accuracy using the history object.
