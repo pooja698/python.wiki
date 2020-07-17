@@ -21,3 +21,5 @@
 ### Did the performance change?
 ## 2. predict the first 4 image of the test data. Then, print the actual label for those 4 images (label means the probability associated with them) to check if the model predicted correctly or not.
 ## 3.Visualize Loss and Accuracy using the history object.
+## Bonus Question
+### Program the question 2 using the saved model (.h5 model)
